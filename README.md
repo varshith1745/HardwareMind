@@ -1,4 +1,7 @@
 # 🧠 HardwareMind: AI-Powered Local Hardware Q&A Assistant
+🚀 Live Demo
+
+Try HardwareMind here:https://hardwaremind-kuzdudsry8hcxtgw3kugiq.streamlit.app/
 
 Ask your Linux machine questions in plain English ("Is my SSD NVMe?", "What about my GPU?") and get answers built from **real, read-only system inspection**, never from the model's imagination. Runs 100% locally with [Ollama](https://ollama.com).
 
